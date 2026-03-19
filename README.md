@@ -1,2 +1,3 @@
-# fast-travel-planner-okad
-Automated issue comment bot repository
+# Fast Travel Planner Okad
+
+Automated issue comment bot repository.
